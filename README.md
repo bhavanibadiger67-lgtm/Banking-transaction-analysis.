@@ -1,12 +1,12 @@
-# Banking-transaction-analysis.
-SQL and Power BI analysis of banking transactions, payment failures, and channel performance.
-
 # Banking Transaction Analysis | SQL and Power BI
 
-## Problem
-The goal of this project is to understand why banking transactions fail and identify ways to reduce failures.
+## Project Overview
+This project analyses banking transactions to understand transaction failures and compare payment channel performance.
 
-## Data
+## Business Problem
+Why are banking transactions failing, and what can be done to reduce failures?
+
+## Dataset
 - Total transactions: 11,799
 - Total customers: 400
 - Total accounts: 476
@@ -18,29 +18,33 @@ The goal of this project is to understand why banking transactions fail and iden
 - Power BI
 - DAX
 
-## What I Did
-1. Analysed banking transactions using SQL.
-2. Checked failed transactions by reason and payment channel.
-3. Compared transaction failure percentages across channels.
-4. Created a failure percentage measure using DAX.
-5. Built a Power BI dashboard with KPI cards, charts, and filters.
+## Analysis Performed
+- Analysed transactions by status and payment channel.
+- Identified the main reasons for failed transactions.
+- Calculated failure percentages by channel using SQL and DAX.
+- Built a Power BI dashboard with KPI cards, charts, and filters.
 
 ## Key Findings
-1. Insufficient balance was the most common failure reason, with 230 failures.
-2. Bank server timeout caused 129 failures.
-3. Incorrect PIN caused 97 failures.
-4. UPI had the highest transaction failure rate at approximately 7.02%.
+- Insufficient balance: 230 failures.
+- Bank server timeout: 129 failures.
+- Incorrect PIN: 97 failures.
+- Network Error: 91 failures.
+- UPI had the highest failure percentage at approximately 7.02%.
 
 ## Recommendations
-1. Show customers their available balance before payment.
-2. Investigate bank server timeouts and improve system reliability.
-3. Provide secure PIN reset options.
-4. Notify customers when they approach their transaction limits.
+- Show customers their available balance before payment.
+- Investigate bank server timeouts and improve system reliability.
+- Provide secure PIN reset options.
+- Notify customers when they approach transaction limits.
 
-## Dashboard
-The dashboard screenshot will be added here after uploading it.
+## Dashboard Screenshot
+
+![Banking Transaction Analysis Dashboard](./Screenshot%202026-12-04%20154023.png)
 
 ## Project Files
-- `sql/` — SQL queries used in the analysis.
-- `dashboard/` — Power BI file and dashboard screenshots.
-- `data/` — Practice dataset used for analysis.
+- `SQLQuery3.sql` — SQL queries.
+- `transactions.csv` — Transaction data.
+- `customers.csv` — Customer data.
+- `accounts.csv` — Account data.
+- `data_dictionary.csv` — Data column descriptions.
+- `Screenshot 2026-12-04 154023.png` — Dashboard screenshot.
