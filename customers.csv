@@ -1,0 +1,401 @@
+customer_id,city,age_group,segment,join_date,acquisition_channel
+C0001,Chennai,45-54,Retail,2025-07-27,Website
+C0002,Hyderabad,25-34,Retail,2025-06-08,Branch
+C0003,Chennai,18-24,Retail,2024-05-25,Partner App
+C0004,Hyderabad,18-24,Student,2025-10-31,Branch
+C0005,Bengaluru,18-24,Student,2024-03-05,Website
+C0006,Delhi,25-34,Retail,2026-03-07,Website
+C0007,Bengaluru,35-44,Retail,2025-05-26,Partner App
+C0008,Mumbai,18-24,Student,2026-05-10,Website
+C0009,Chennai,45-54,Retail,2024-01-31,Branch
+C0010,Bengaluru,18-24,Student,2025-01-30,Branch
+C0011,Kolkata,45-54,Retail,2024-02-23,Partner App
+C0012,Hyderabad,35-44,Retail,2025-10-06,Branch
+C0013,Chennai,18-24,Retail,2024-01-16,Website
+C0014,Delhi,45-54,Retail,2024-04-13,Website
+C0015,Bengaluru,25-34,Premium,2024-07-11,Partner App
+C0016,Kolkata,18-24,Retail,2024-04-29,Referral
+C0017,Kolkata,18-24,Student,2026-04-02,Branch
+C0018,Hyderabad,55+,Retail,2025-02-07,Branch
+C0019,Mumbai,55+,Retail,2024-05-29,Referral
+C0020,Bengaluru,18-24,Student,2025-01-30,Website
+C0021,Delhi,55+,Retail,2025-01-12,Partner App
+C0022,Bengaluru,18-24,Student,2024-05-18,Website
+C0023,Mumbai,25-34,Retail,2024-08-21,Website
+C0024,Kolkata,45-54,Premium,2025-07-21,Branch
+C0025,Delhi,35-44,Retail,2024-04-16,Website
+C0026,Pune,55+,Premium,2025-02-05,Partner App
+C0027,Kolkata,25-34,Retail,2024-06-28,Website
+C0028,Hyderabad,35-44,Retail,2025-10-31,Website
+C0029,Bengaluru,18-24,Student,2024-07-27,Partner App
+C0030,Mumbai,55+,Retail,2024-03-02,Website
+C0031,Kolkata,55+,Retail,2024-05-21,Website
+C0032,Mumbai,35-44,Retail,2024-01-19,Branch
+C0033,Bengaluru,35-44,Retail,2025-10-13,Referral
+C0034,Delhi,18-24,Retail,2024-03-15,Website
+C0035,Hyderabad,18-24,Premium,2024-12-15,Partner App
+C0036,Delhi,18-24,Student,2024-01-31,Partner App
+C0037,Bengaluru,18-24,Retail,2024-01-13,Referral
+C0038,Kolkata,18-24,Student,2026-01-15,Partner App
+C0039,Delhi,55+,Retail,2026-05-08,Branch
+C0040,Mumbai,18-24,Retail,2024-03-30,Partner App
+C0041,Mumbai,18-24,Premium,2025-11-06,Referral
+C0042,Delhi,35-44,Retail,2025-11-25,Partner App
+C0043,Hyderabad,25-34,Retail,2024-09-04,Partner App
+C0044,Pune,18-24,Student,2026-02-11,Partner App
+C0045,Bengaluru,35-44,Retail,2024-11-20,Branch
+C0046,Bangalore,45-54,Premium,2024-10-10,Referral
+C0047,Hyderabad,18-24,Student,2026-04-30,Partner App
+C0048,Kolkata,45-54,Premium,2026-01-03,Referral
+C0049,Hyderabad,35-44,Retail,2024-02-02,Referral
+C0050,Hyderabad,45-54,Retail,2026-03-21,Partner App
+C0051,Mumbai,25-34,Retail,2026-02-26,Branch
+C0052,Hyderabad,18-24,Student,2024-04-28,Referral
+C0053,Pune,18-24,Student,2025-12-01,Referral
+C0054,Delhi,18-24,Retail,2024-01-12,Website
+C0055,Hyderabad,55+,Retail,2026-03-08,Website
+C0056,Mumbai,45-54,Retail,2026-03-21,Partner App
+C0057,Pune,18-24,Retail,2025-04-09,Partner App
+C0058,Chennai,35-44,Retail,2025-10-30,Partner App
+C0059,Pune,18-24,Retail,2024-07-28,Website
+C0060,Kolkata,55+,Retail,2025-02-03,Referral
+C0061,Mumbai,18-24,Retail,2026-01-05,Branch
+C0062,Mumbai,18-24,Retail,2025-07-17,Website
+C0063,Bengaluru,18-24,Student,2024-03-06,Referral
+C0064,Kolkata,55+,Premium,2024-05-23,Partner App
+C0065,Hyderabad,18-24,Student,2025-05-19,Website
+C0066,Chennai,25-34,Retail,2025-07-26,Referral
+C0067,Pune,55+,Retail,2025-01-25,Website
+C0068,Delhi,55+,Retail,2024-05-24,Partner App
+C0069,Bengaluru,45-54,Retail,2025-07-02,Branch
+C0070,Mumbai,55+,Retail,2024-02-15,Branch
+C0071,Kolkata,45-54,Retail,2025-12-08,Partner App
+C0072,Mumbai,18-24,Student,2026-03-30,Partner App
+C0073,Chennai,45-54,Retail,2024-12-13,Referral
+C0074,Kolkata,25-34,Retail,2025-03-05,Branch
+C0075,Hyderabad,35-44,Retail,2024-06-08,Referral
+C0076,Chennai,18-24,Retail,2025-05-25,Referral
+C0077,Delhi,45-54,Premium,2025-12-19,Partner App
+C0078,Bengaluru,18-24,Student,2025-09-22,Website
+C0079,Delhi,25-34,Retail,2026-05-21,Website
+C0080,Pune,18-24,Student,2025-10-04,Referral
+C0081,Kolkata,18-24,Retail,2024-07-18,Website
+C0082,Mumbai,18-24,Student,2024-05-15,Branch
+C0083,Hyderabad,25-34,Retail,2025-03-07,Partner App
+C0084,Bengaluru,35-44,Retail,2026-03-29,Referral
+C0085,Mumbai,25-34,Retail,2025-06-01,Branch
+C0086,Delhi,55+,Retail,2024-01-25,Partner App
+C0087,Bengaluru,25-34,Retail,2024-07-07,Referral
+C0088,Bengaluru,18-24,Student,2024-04-07,Partner App
+C0089,Delhi,55+,Retail,2024-04-09,Referral
+C0090,Hyderabad,18-24,Retail,2025-09-07,Website
+C0091,Mumbai,25-34,Retail,2025-04-09,Website
+C0092,Pune,45-54,Retail,2026-03-22,Website
+C0093,Mumbai,18-24,Retail,2024-12-15,Website
+C0094,Mumbai,18-24,Student,2025-02-19,Referral
+C0095,Bengaluru,25-34,Premium,2026-02-22,Branch
+C0096,Bengaluru,35-44,Premium,2024-11-04,Branch
+C0097,Bengaluru,45-54,Retail,2025-11-13,Website
+C0098,Delhi,25-34,Retail,2025-02-02,Branch
+C0099,Hyderabad,25-34,Premium,2025-08-11,Referral
+C0100,Bengaluru,45-54,Retail,2025-05-31,Branch
+C0101,Mumbai,55+,Retail,2024-09-13,Partner App
+C0102,Bengaluru,18-24,Student,2025-08-04,Partner App
+C0103,Hyderabad,18-24,Student,2024-03-19,Branch
+C0104,Kolkata,45-54,Retail,2024-06-12,Branch
+C0105,Delhi,55+,Retail,2025-05-21,Referral
+C0106,Mumbai,35-44,Retail,2024-10-19,Referral
+C0107,Bengaluru,25-34,Retail,2026-03-02,Partner App
+C0108,Mumbai,45-54,Premium,2025-02-03,Branch
+C0109,Bengaluru,25-34,Retail,2026-01-10,Partner App
+C0110,Mumbai,55+,Premium,2024-09-13,Branch
+C0111,Bengaluru,18-24,Student,2026-01-10,Website
+C0112,Mumbai,18-24,Retail,2024-04-27,Website
+C0113,Bengaluru,18-24,Student,2024-12-31,Partner App
+C0114,Mumbai,55+,Retail,2025-03-02,Partner App
+C0115,Kolkata,35-44,Retail,2026-01-31,Website
+C0116,Mumbai,55+,Retail,2024-04-26,Referral
+C0117,Delhi,55+,Retail,2025-09-16,Website
+C0118,Kolkata,55+,Retail,2026-02-10,Website
+C0119,Bengaluru,18-24,Student,2024-02-10,Referral
+C0120,Mumbai,35-44,Retail,2025-09-30,Branch
+C0121,Mumbai,35-44,Premium,2025-11-23,Partner App
+C0122,Delhi,25-34,Retail,2024-08-03,Branch
+C0123,Hyderabad,18-24,Student,2025-04-03,Website
+C0124,Chennai,35-44,Retail,2026-02-04,Website
+C0125,Delhi,25-34,Premium,2025-09-02,Partner App
+C0126,Pune,18-24,Premium,2025-08-17,Branch
+C0127,Hyderabad,35-44,Retail,2025-08-04,Branch
+C0128,Hyderabad,35-44,Retail,2024-08-06,Partner App
+C0129,Pune,25-34,Premium,2025-12-11,Referral
+C0130,Bengaluru,45-54,Premium,2024-11-30,Referral
+C0131,Delhi,25-34,Retail,2026-04-02,Partner App
+C0132,Mumbai,18-24,Student,2026-01-17,Referral
+C0133,Mumbai,18-24,Student,2024-01-25,Partner App
+C0134,Chennai,55+,Premium,2026-01-26,Website
+C0135,Bengaluru,18-24,Student,2025-07-30,Partner App
+C0136,Mumbai,18-24,Student,2024-10-15,Branch
+C0137,Bengaluru,45-54,Retail,2025-08-04,Branch
+C0138,Bengaluru,18-24,Retail,2024-11-08,Referral
+C0139,Hyderabad,25-34,Premium,2024-11-17,Branch
+C0140,Hyderabad,45-54,Premium,2025-10-26,Referral
+C0141,Chennai,35-44,Premium,2025-02-07,Website
+C0142,Bengaluru,55+,Retail,2025-07-04,Branch
+C0143,Mumbai,18-24,Retail,2026-04-26,Partner App
+C0144,Delhi,18-24,Student,2026-06-28,Branch
+C0145,Bengaluru,45-54,Retail,2025-12-28,Website
+C0146,Mumbai,25-34,Retail,2024-06-15,Referral
+C0147,Mumbai,18-24,Retail,2025-03-11,Partner App
+C0148,Bengaluru,25-34,Retail,2024-04-27,Branch
+C0149,Pune,18-24,Premium,2024-01-18,Referral
+C0150,Delhi,55+,Retail,2024-07-07,Partner App
+C0151,Pune,45-54,Retail,2024-08-17,Website
+C0152,Kolkata,18-24,Student,2024-11-15,Partner App
+C0153,Pune,18-24,Student,2025-05-11,Referral
+C0154,Delhi,25-34,Premium,2026-03-01,Partner App
+C0155,Mumbai,55+,Retail,2024-05-17,Referral
+C0156,Mumbai,18-24,Premium,2024-02-29,Partner App
+C0157,Hyderabad,18-24,Student,2025-04-05,Website
+C0158,Mumbai,55+,Retail,2026-03-01,Website
+C0159,Delhi,25-34,Retail,2025-09-26,Website
+C0160,Bengaluru,25-34,Retail,2026-04-21,Branch
+C0161,Bengaluru,45-54,Retail,2025-09-21,Partner App
+C0162,Pune,35-44,Retail,2026-02-05,Branch
+C0163,Hyderabad,45-54,Premium,2025-03-02,Website
+C0164,Bengaluru,35-44,Retail,2025-02-27,Referral
+C0165,Kolkata,18-24,Retail,2024-03-18,Referral
+C0166,Mumbai,45-54,Retail,2024-05-23,Branch
+C0167,Hyderabad,45-54,Premium,2024-01-13,Website
+C0168,Bengaluru,25-34,Retail,2024-04-26,Website
+C0169,Chennai,35-44,Retail,2025-01-20,Partner App
+C0170,Bengaluru,18-24,Retail,2024-03-30,Referral
+C0171,Chennai,35-44,Retail,2024-10-07,Partner App
+C0172,Hyderabad,18-24,Student,2024-04-04,Website
+C0173,Bengaluru,18-24,Premium,2025-12-26,Partner App
+C0174,Bengaluru,18-24,Retail,2024-04-02,Partner App
+C0175,Pune,55+,Retail,2024-03-15,Website
+C0176,Hyderabad,45-54,Retail,2026-02-24,Referral
+C0177,Mumbai,18-24,Student,2025-09-29,Referral
+C0178,Kolkata,18-24,Student,2026-03-19,Branch
+C0179,Hyderabad,18-24,Retail,2024-07-12,Partner App
+C0180,Pune,55+,Retail,2024-12-06,Website
+C0181,Delhi,35-44,Retail,2025-07-05,Website
+C0182,Delhi,25-34,Retail,2024-07-21,Branch
+C0183,Bengaluru,45-54,Retail,2024-07-21,Partner App
+C0184,Pune,35-44,Premium,2024-12-03,Partner App
+C0185,Bengaluru,18-24,Student,2025-04-08,Branch
+C0186,Chennai,35-44,Retail,2024-09-27,Website
+C0187,Hyderabad,35-44,Retail,2026-04-24,Website
+C0188,Bengaluru,55+,Premium,2025-01-06,Branch
+C0189,Kolkata,25-34,Retail,2025-02-17,Referral
+C0190,Mumbai,55+,Premium,2026-05-17,Branch
+C0191,Bengaluru,45-54,Retail,2025-02-25,Branch
+C0192,Bangalore,25-34,Retail,2024-06-26,Referral
+C0193,Hyderabad,25-34,Retail,2026-03-13,Partner App
+C0194,Mumbai,18-24,Student,2025-09-06,Partner App
+C0195,Delhi,45-54,Premium,2025-05-12,Partner App
+C0196,Delhi,55+,Retail,2024-04-27,Partner App
+C0197,Bengaluru,55+,Retail,2024-01-25,Partner App
+C0198,Chennai,55+,Premium,2025-09-03,Branch
+C0199,Delhi,45-54,Retail,2026-05-14,Branch
+C0200,Mumbai,35-44,Retail,2024-04-17,Partner App
+C0201,Pune,18-24,Student,2026-06-19,Referral
+C0202,Bengaluru,18-24,Student,2025-03-07,Partner App
+C0203,Chennai,18-24,Retail,2024-03-14,Partner App
+C0204,Bengaluru,25-34,Retail,2024-09-06,Branch
+C0205,Mumbai,35-44,Retail,2025-04-05,Website
+C0206,Mumbai,35-44,Retail,2024-02-01,Partner App
+C0207,Delhi,25-34,Retail,2026-03-06,Website
+C0208,Bengaluru,35-44,Retail,2025-12-10,Partner App
+C0209,Kolkata,25-34,Retail,2025-10-12,Website
+C0210,Hyderabad,35-44,Retail,2026-06-20,Referral
+C0211,Hyderabad,18-24,Student,2024-10-07,Website
+C0212,Bengaluru,25-34,Retail,2026-03-08,Referral
+C0213,Bengaluru,25-34,Retail,2025-12-08,Referral
+C0214,Delhi,18-24,Premium,2025-01-16,Website
+C0215,Mumbai,18-24,Student,2024-07-03,Branch
+C0216,Delhi,55+,Retail,2024-03-19,Branch
+C0217,Mumbai,55+,Retail,2025-08-23,Branch
+C0218,Bengaluru,55+,Retail,2026-02-12,Branch
+C0219,Bengaluru,45-54,Retail,2024-06-03,Partner App
+C0220,Bangalore,35-44,Retail,2025-05-26,Referral
+C0221,Mumbai,55+,Premium,2026-03-12,Website
+C0222,Hyderabad,25-34,Retail,2026-02-28,Partner App
+C0223,Chennai,25-34,Retail,2024-09-19,Referral
+C0224,Hyderabad,35-44,Retail,2024-08-14,Branch
+C0225,Delhi,25-34,Retail,2026-01-01,Referral
+C0226,Chennai,55+,Retail,2024-01-19,Partner App
+C0227,Bengaluru,25-34,Premium,2026-05-27,Website
+C0228,Bengaluru,35-44,Retail,2024-02-25,Referral
+C0229,Pune,25-34,Premium,2025-05-25,Partner App
+C0230,Hyderabad,55+,Retail,2024-06-12,Partner App
+C0231,Hyderabad,18-24,Retail,2025-02-24,Website
+C0232,Bengaluru,45-54,Retail,2026-02-18,Branch
+C0233,Bengaluru,45-54,Retail,2025-02-23,Referral
+C0234,Hyderabad,55+,Retail,2024-03-19,Website
+C0235,Mumbai,45-54,Retail,2024-05-01,Branch
+C0236,Kolkata,18-24,Student,2025-01-07,Website
+C0237,Kolkata,35-44,Retail,2025-02-16,Website
+C0238,Bengaluru,45-54,Retail,2025-02-06,Branch
+C0239,Chennai,25-34,Retail,2024-12-21,Partner App
+C0240,Chennai,45-54,Retail,2024-08-07,Partner App
+C0241,Pune,25-34,Retail,2025-10-03,Partner App
+C0242,Mumbai,35-44,Retail,2024-02-18,Branch
+C0243,Mumbai,25-34,Retail,2026-01-29,Referral
+C0244,Kolkata,35-44,Retail,2024-02-28,Website
+C0245,Bengaluru,35-44,Premium,2026-01-10,Partner App
+C0246,Mumbai,55+,Retail,2026-05-25,Branch
+C0247,Bangalore,25-34,Retail,2025-09-14,Website
+C0248,Delhi,25-34,Retail,2024-11-15,Referral
+C0249,Bengaluru,25-34,Retail,2025-04-07,Referral
+C0250,Mumbai,35-44,Retail,2025-04-05,Website
+C0251,Bengaluru,18-24,Retail,2025-01-14,Branch
+C0252,Chennai,35-44,Premium,2025-05-09,Branch
+C0253,Mumbai,18-24,Student,2024-08-09,Branch
+C0254,Chennai,18-24,Student,2026-06-08,Referral
+C0255,Delhi,45-54,Retail,2025-03-13,Partner App
+C0256,Mumbai,18-24,Student,2024-10-18,Website
+C0257,Bengaluru,18-24,Student,2024-07-25,Website
+C0258,Delhi,25-34,Retail,2026-01-30,Partner App
+C0259,Mumbai,18-24,Retail,2025-12-19,Partner App
+C0260,Mumbai,45-54,Retail,2024-03-05,Partner App
+C0261,Mumbai,18-24,Student,2024-11-03,Referral
+C0262,Pune,55+,Retail,2024-02-06,Referral
+C0263,Hyderabad,45-54,Retail,2025-11-15,Referral
+C0264,Hyderabad,18-24,Student,2025-01-06,Website
+C0265,Delhi,55+,Premium,2025-10-04,Partner App
+C0266,Pune,45-54,Retail,2024-03-10,Partner App
+C0267,Mumbai,45-54,Retail,2024-05-19,Referral
+C0268,Bengaluru,25-34,Retail,2024-01-22,Referral
+C0269,Kolkata,45-54,Premium,2024-08-28,Branch
+C0270,Chennai,18-24,Retail,2025-05-20,Referral
+C0271,Mumbai,25-34,Retail,2024-04-16,Partner App
+C0272,Bengaluru,55+,Premium,2024-07-15,Partner App
+C0273,Mumbai,18-24,Student,2024-10-27,Partner App
+C0274,Hyderabad,55+,Retail,2024-09-12,Website
+C0275,Pune,18-24,Student,2024-03-11,Referral
+C0276,Hyderabad,18-24,Retail,2025-04-07,Website
+C0277,Bengaluru,35-44,Retail,2025-02-26,Partner App
+C0278,Mumbai,35-44,Retail,2026-03-26,Referral
+C0279,Pune,25-34,Premium,2024-11-30,Website
+C0280,Bengaluru,35-44,Retail,2025-03-06,Website
+C0281,Mumbai,25-34,Retail,2025-01-20,Branch
+C0282,Kolkata,25-34,Retail,2025-12-11,Referral
+C0283,Hyderabad,45-54,Premium,2025-03-05,Website
+C0284,Pune,25-34,Retail,2025-12-31,Referral
+C0285,Bengaluru,35-44,Retail,2025-07-05,Branch
+C0286,Mumbai,18-24,Student,2026-05-26,Referral
+C0287,Mumbai,45-54,Retail,2026-06-09,Partner App
+C0288,Hyderabad,55+,Premium,2025-08-13,Referral
+C0289,Pune,18-24,Student,2024-05-30,Referral
+C0290,Mumbai,18-24,Student,2025-03-19,Branch
+C0291,Hyderabad,35-44,Retail,2025-08-05,Referral
+C0292,Delhi,55+,Retail,2025-05-08,Branch
+C0293,Mumbai,18-24,Retail,2024-01-08,Branch
+C0294,Chennai,45-54,Retail,2025-05-10,Partner App
+C0295,Mumbai,18-24,Retail,2024-12-25,Website
+C0296,Mumbai,25-34,Retail,2025-11-03,Referral
+C0297,Pune,18-24,Student,2026-04-04,Branch
+C0298,Delhi,18-24,Retail,2024-01-28,Referral
+C0299,Bengaluru,45-54,Retail,2026-02-10,Branch
+C0300,Bengaluru,18-24,Student,2024-03-06,Referral
+C0301,Delhi,18-24,Student,2026-03-22,Referral
+C0302,Chennai,18-24,Student,2026-04-27,Branch
+C0303,Hyderabad,18-24,Student,2025-05-08,Referral
+C0304,Delhi,18-24,Student,2025-09-30,Website
+C0305,Hyderabad,35-44,Retail,2026-01-11,Partner App
+C0306,Hyderabad,55+,Retail,2024-10-12,Branch
+C0307,Bengaluru,25-34,Retail,2024-08-06,Referral
+C0308,Bengaluru,35-44,Premium,2024-06-30,Referral
+C0309,Delhi,45-54,Retail,2024-01-23,Branch
+C0310,Chennai,18-24,Retail,2025-07-04,Website
+C0311,Delhi,35-44,Retail,2026-02-11,Partner App
+C0312,Chennai,25-34,Retail,2024-08-12,Referral
+C0313,Mumbai,25-34,Retail,2025-02-03,Referral
+C0314,Hyderabad,45-54,Retail,2024-01-11,Branch
+C0315,Delhi,45-54,Retail,2025-09-23,Branch
+C0316,Delhi,45-54,Retail,2026-01-26,Partner App
+C0317,Hyderabad,18-24,Student,2025-05-28,Branch
+C0318,Delhi,35-44,Retail,2024-02-02,Branch
+C0319,Delhi,35-44,Retail,2024-11-28,Referral
+C0320,Mumbai,25-34,Retail,2025-04-25,Partner App
+C0321,Hyderabad,25-34,Retail,2024-07-10,Branch
+C0322,Mumbai,25-34,Premium,2025-06-07,Branch
+C0323,Mumbai,25-34,Premium,2024-09-13,Branch
+C0324,Kolkata,18-24,Student,2024-07-19,Website
+C0325,Chennai,25-34,Retail,2025-07-22,Branch
+C0326,Pune,18-24,Premium,2026-05-25,Website
+C0327,Bengaluru,18-24,Student,2024-07-01,Referral
+C0328,Bengaluru,18-24,Student,2024-08-12,Website
+C0329,Hyderabad,45-54,Retail,2024-02-01,Branch
+C0330,Hyderabad,25-34,Retail,2025-10-26,Partner App
+C0331,Mumbai,35-44,Retail,2026-04-16,Website
+C0332,Bengaluru,55+,Premium,2024-07-04,Partner App
+C0333,Kolkata,55+,Retail,2024-10-11,Referral
+C0334,Hyderabad,35-44,Retail,2024-01-09,Referral
+C0335,Hyderabad,45-54,Premium,2024-07-23,Referral
+C0336,Bengaluru,18-24,Student,2025-02-22,Branch
+C0337,Mumbai,18-24,Student,2024-12-20,Partner App
+C0338,Pune,18-24,Retail,2024-10-18,Partner App
+C0339,Chennai,55+,Retail,2025-05-03,Website
+C0340,Mumbai,55+,Retail,2024-03-06,Partner App
+C0341,Hyderabad,55+,Premium,2024-10-01,Website
+C0342,Pune,35-44,Retail,2025-01-18,Partner App
+C0343,Pune,55+,Retail,2024-12-15,Branch
+C0344,Bengaluru,35-44,Retail,2024-04-11,Branch
+C0345,Hyderabad,18-24,Retail,2026-01-10,Website
+C0346,Delhi,45-54,Retail,2025-01-05,Branch
+C0347,Mumbai,18-24,Student,2024-01-22,Website
+C0348,Bengaluru,45-54,Retail,2025-12-18,Partner App
+C0349,Delhi,45-54,Premium,2024-08-11,Referral
+C0350,Chennai,18-24,Student,2025-06-11,Branch
+C0351,Chennai,35-44,Retail,2025-10-26,Partner App
+C0352,Bengaluru,35-44,Premium,2024-05-02,Referral
+C0353,Mumbai,18-24,Student,2026-06-22,Branch
+C0354,Delhi,18-24,Premium,2024-04-06,Branch
+C0355,Delhi,35-44,Retail,2024-05-12,Referral
+C0356,Mumbai,18-24,Retail,2024-09-08,Website
+C0357,Delhi,18-24,Retail,2024-06-23,Website
+C0358,Mumbai,55+,Retail,2025-07-31,Branch
+C0359,Chennai,18-24,Retail,2024-01-11,Partner App
+C0360,Mumbai,45-54,Retail,2025-06-27,Referral
+C0361,Pune,18-24,Student,2025-07-10,Branch
+C0362,Mumbai,18-24,Retail,2024-11-02,Partner App
+C0363,Kolkata,55+,Retail,2025-05-15,Website
+C0364,Bengaluru,35-44,Retail,2025-05-27,Referral
+C0365,Bangalore,45-54,Premium,2024-09-21,Partner App
+C0366,Bengaluru,35-44,Retail,2025-03-16,Branch
+C0367,Mumbai,25-34,Retail,2025-01-26,Branch
+C0368,Delhi,25-34,Premium,2024-02-03,Partner App
+C0369,Kolkata,18-24,Premium,2025-01-17,Referral
+C0370,Hyderabad,18-24,Student,2025-01-09,Referral
+C0371,Mumbai,45-54,Retail,2026-02-19,Branch
+C0372,Pune,25-34,Retail,2026-02-10,Referral
+C0373,Delhi,35-44,Retail,2026-04-07,Partner App
+C0374,Bengaluru,25-34,Retail,2025-08-08,Referral
+C0375,Bengaluru,35-44,Retail,2024-11-20,Referral
+C0376,Mumbai,18-24,Retail,2026-02-20,Website
+C0377,Hyderabad,18-24,Student,2025-10-16,Website
+C0378,Delhi,35-44,Retail,2024-01-06,Branch
+C0379,Chennai,45-54,Retail,2024-03-26,Partner App
+C0380,Mumbai,18-24,Premium,2026-03-31,Branch
+C0381,Delhi,18-24,Student,2024-12-30,Branch
+C0382,Kolkata,55+,Premium,2025-02-10,Branch
+C0383,Mumbai,18-24,Student,2024-08-04,Website
+C0384,Mumbai,18-24,Student,2024-05-06,Partner App
+C0385,Bengaluru,45-54,Retail,2025-03-18,Partner App
+C0386,Chennai,18-24,Retail,2026-03-28,Website
+C0387,Mumbai,25-34,Premium,2024-11-27,Referral
+C0388,Mumbai,55+,Retail,2026-04-02,Partner App
+C0389,Hyderabad,45-54,Retail,2025-08-20,Referral
+C0390,Mumbai,45-54,Retail,2025-05-16,Branch
+C0391,Mumbai,25-34,Retail,2024-03-06,Website
+C0392,Bengaluru,45-54,Retail,2025-09-24,Partner App
+C0393,Chennai,18-24,Retail,2024-04-30,Referral
+C0394,Hyderabad,55+,Retail,2024-06-02,Website
+C0395,Delhi,35-44,Retail,2024-12-07,Referral
+C0396,Kolkata,55+,Retail,2026-03-13,Referral
+C0397,Bengaluru,35-44,Retail,2026-02-22,Referral
+C0398,Mumbai,35-44,Retail,2026-03-17,Branch
+C0399,Pune,35-44,Retail,2024-01-21,Referral
+C0400,Bengaluru,18-24,Retail,2024-05-14,Referral

@@ -1,0 +1,22 @@
+table,column,meaning
+customers,customer_id,Unique customer ID (primary key)
+customers,city,Customer home city
+customers,age_group,Age band
+customers,segment,"Retail, Premium or Student"
+customers,join_date,Date customer joined the bank
+customers,acquisition_channel,How the customer was acquired
+accounts,account_id,Unique account ID (primary key)
+accounts,customer_id,Owner of the account (links to customers)
+accounts,account_type,Savings or Current
+accounts,open_date,Account opening date
+accounts,status,Account status
+transactions,txn_id,Transaction ID. Should be unique
+transactions,account_id,Account that made the transaction (links to accounts)
+transactions,txn_datetime,Date and time of the transaction
+transactions,channel,"UPI, Card, NetBanking, IMPS or ATM"
+transactions,txn_type,Debit or Credit
+transactions,amount,Transaction amount in rupees
+transactions,merchant_category,What the money was spent on
+transactions,status,"Success, Failed or Pending"
+transactions,failure_reason,"Reason, only filled when status is Failed"
+transactions,app_version,"Mobile app version, only filled for UPI"
